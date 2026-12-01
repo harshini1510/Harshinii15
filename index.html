@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COIN CASCADE GAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <!-- Instruction Screen -->
+        <section id="instructionScreen" class="instruction-screen">
+
+            <h1>COIN CASCADE GAME</h1>
+            <p class="subtitle">
+                Catch the golden balls. Avoid the red balls!
+            </p>
+
+            <div class="instruction-box">
+
+                <h2>HOW TO PLAY</h2>
+
+                <div class="instruction-item">
+                    <span class="symbol">⌨️</span>
+                    <div>
+                        <h3>Controls</h3>
+                        <p>Use LEFT and RIGHT arrow keys to move.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-item">
+                    <span class="symbol">🟡</span>
+                    <div>
+                        <h3>Golden Balls</h3>
+                        <p>Catch golden balls to increase your score.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-item">
+                    <span class="symbol">🔴</span>
+                    <div>
+                        <h3>Red Balls</h3>
+                        <p>Avoid red balls. Each hit reduces one life.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-item">
+                    <span class="symbol">💙</span>
+                    <div>
+                        <h3>Obstacles</h3>
+                        <p>Balls disappear when they touch the blue obstacle lines.</p>
+                    </div>
+                </div>
+
+                <div class="instruction-item">
+                    <span class="symbol">❤️</span>
+                    <div>
+                        <h3>Lives</h3>
+                        <p>You have 3 lives for the entire game.</p>
+                    </div>
+                </div>
+
+                <h3 class="level-heading">LEVEL CHALLENGES</h3>
+
+                <div class="level-list">
+                    <p>
+                        <span>LEVEL 1 – EASY</span>
+                        Catch 10 golden balls
+                    </p>
+
+                    <p>
+                        <span>LEVEL 2 – MEDIUM</span>
+                        Catch 15 golden balls
+                    </p>
+
+                    <p>
+                        <span>LEVEL 3 – HARD</span>
+                        Catch 20 golden balls
+                    </p>
+                </div>
+
+                <p class="final-note">
+                    Complete all 3 levels to WIN!
+                </p>
+
+            </div>
+
+            <button id="startBtn">START GAME</button>
+
+        </section>
+
+        <!-- Game Screen -->
+        <section id="gameScreen" class="game-screen hidden">
+
+            <h1 class="game-title">COIN CASCADE GAME</h1>
+
+            <div class="hud">
+
+                <div class="hud-box">
+                    <span>SCORE</span>
+                    <strong id="score">0</strong>
+                </div>
+
+                <div class="hud-box">
+                    <span>LEVEL</span>
+                    <strong id="level">1</strong>
+                </div>
+
+                <div class="hud-box">
+                    <span>TARGET</span>
+                    <strong id="target">0 / 10</strong>
+                </div>
+
+                <div class="hud-box">
+                    <span>TIME</span>
+                    <strong id="time">60</strong>
+                </div>
+
+                <div class="hud-box">
+                    <span>LIVES</span>
+                    <strong id="lives">❤️❤️❤️</strong>
+                </div>
+
+            </div>
+
+            <div class="canvas-container">
+
+                <canvas id="gameCanvas" width="400" height="500"></canvas>
+
+                <div id="messageOverlay" class="message-overlay hidden">
+                    <h2 id="messageTitle"></h2>
+                    <p id="messageText"></p>
+                </div>
+
+            </div>
+
+            <p class="control-note">
+                Use ← and → arrow keys to move
+            </p>
+
+            <button id="restartBtn">RESTART GAME</button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
